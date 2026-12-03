@@ -11,3 +11,11 @@ int main() {
     if(!found) printf("Not Found");
     return 0;
 }
+
+/*
+Output:
+Enter n: 5
+Enter elements: 10 20 30 40 50
+Enter key: 30
+Element found at position 3
+*/
